@@ -1,0 +1,94 @@
+# =====================
+# Python
+# =====================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Distribution / packaging
+*.egg-info/
+*.egg
+.eggs/
+build/
+develop-eggs/
+sdist/
+wheels/
+
+# =====================
+# Node.js
+# =====================
+node_modules/
+dist/
+.npm
+.yarn/
+*.tsbuildinfo
+
+# =====================
+# Environment & Secrets
+# =====================
+.env
+.env.local
+.env.*.local
+
+# =====================
+# IDE / Editor
+# =====================
+.vscode/
+.idea/
+.cursor/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# =====================
+# Testing & Linting
+# =====================
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+coverage/
+htmlcov/
+.nyc_output/
+
+# =====================
+# Database
+# =====================
+*.sqlite3
+*.db
+
+# =====================
+# Docker volumes
+# =====================
+data/
+
+# =====================
+# Logs
+# =====================
+*.log
+logs/
+
+# =====================
+# OS
+# =====================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# =====================
+# Misc
+# =====================
+*.bak
+*.tmp
+*.temp
