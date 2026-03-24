@@ -71,7 +71,7 @@
 ### 1. 克隆与配置
 
 ```bash
-git clone https://github.com/<your-org>/research-agent.git
+git clone https://github.com/Youlixiya/ResearchHub.git
 cd research-agent
 cp .env.example .env
 ```
