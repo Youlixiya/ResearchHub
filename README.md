@@ -1,3 +1,5 @@
+
+
 <div align="center">
   <img src="assets/rh-logo.svg" alt="ResearchHub" width="120" height="104" />
   <h1>ResearchHub</h1>
@@ -74,7 +76,7 @@
 
 ```bash
 git clone https://github.com/Youlixiya/ResearchHub.git
-cd research-agent
+cd ResearchHub
 cp .env.example .env
 ```
 
